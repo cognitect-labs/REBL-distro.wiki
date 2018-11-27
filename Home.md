@@ -1,1 +1,1 @@
-Welcome to the REBL-distro wiki!
+Welcome to the REBL wiki!
