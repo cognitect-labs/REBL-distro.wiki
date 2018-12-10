@@ -9,6 +9,8 @@ Add the following alias to your `deps.edn` file, replacing the path and filename
         :main-opts ["-m" "cognitect.rebl"]}}
 ```
 
-In the [REPL Configuration](https://cursive-ide.com/userguide/repl.html) dialog, choose `clojure.main`. Choose the `Run With Deps` option and specify the `rebl` alias in the text box.
+In the [REPL Configuration](https://cursive-ide.com/userguide/repl.html) dialog, choose `clojure.main`. Choose the `Run With Deps` option and specify the `rebl` alias in the text box:
+
+<img src="https://docs.datomic.com/misc-images/rebl-cursive.png" width="600">
 
 Now when you run your REPL, a REBL window will also start and will display values and input from the Cursive REPL.
