@@ -6,7 +6,7 @@
 
 # Environment Verification
 
-Java version 8 is currently required for REBL.
+Java version 8 is currently required for REBL. Java 11 may be used following this information: https://github.com/cognitect-labs/REBL-distro/issues/10#issuecomment-451173909
 
 1. Inside IntelliLJ open the `Project Structure->Platform settings->SDK` menu.
 2. Verify JDK 8 (seen as 1.8) is available
