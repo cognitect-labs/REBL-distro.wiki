@@ -6,12 +6,10 @@
 
 # Environment Verification
 
-Java version 8 is currently required for REBL. Java 11 may be used following this information: https://github.com/cognitect-labs/REBL-distro/issues/10#issuecomment-451173909
+Java version 8 or Java 11 may be used. The instructions differ, so please follow the appropriate sections.
 
 1. Inside IntelliLJ open the `Project Structure->Platform settings->SDK` menu.
-2. Verify JDK 8 (seen as 1.8) is available
-    * If it is not then use your operating systems package manager to install Java 8 and add it to the available SDKs in Intellij
-3. Go to `Project Settings->Project` and verify or set Java 8 as the project's SDK
+2. Verify the current JDK version.
 
 The default settings for the rest of the project structure are sufficient.
 
@@ -32,7 +30,7 @@ You may use a current project if it was created similarly to the instructions be
 3. Select Deps in the right panel
 4. The default settings for the rest of the dialogs is fine. (You may want a project name more creative than "Untitled" though.)
 
-# REBL
+## REBL - Java 8
 
 Add the following alias to your `deps.edn` file, replacing the path and filename of the REBL jar with the path to your local download of the jar:
 
@@ -45,6 +43,29 @@ Add the following alias to your `deps.edn` file, replacing the path and filename
                             com.cognitect/rebl     {:local/root "/path/to/REBL/REBL-VERSION.jar"}}
                :main-opts  ["-m" "cognitect.rebl"]}}}
 ```
+## REBL - Java 11
+
+Make sure that your local tools are up to date first.
+
+Add the following alias to your `deps.edn` file, replacing the path and filename of the REBL jar with the path to your local download of the jar:
+
+```
+{:deps {}
+ :aliases
+       {:rebl
+        {:extra-deps
+         {org.clojure/clojure {:mvn/version "1.10.0"}
+          org.clojure/core.async {:mvn/version "0.4.490"}
+          com.cognitect/rebl {:local/root "/path/to/REBL/REBL-0.9.109.jar"}
+          org.openjfx/javafx-fxml     {:mvn/version "11.0.1"}
+          org.openjfx/javafx-controls {:mvn/version "11.0.1"}
+          org.openjfx/javafx-swing    {:mvn/version "11.0.1"}
+          org.openjfx/javafx-base     {:mvn/version "11.0.1"}
+          org.openjfx/javafx-web      {:mvn/version "11.0.1"}}
+         :main-opts  ["-m" "cognitect.rebl"]}}}
+```
+
+### Repl configuration
 
 In the [REPL Configuration](https://cursive-ide.com/userguide/repl.html) dialog, choose `clojure.main`. Choose the `Run With Deps` option and specify the `rebl` alias in the text box:
 
@@ -56,7 +77,9 @@ Now when you run your REPL, a REBL window will also start and will display value
 
 ## REBL does not appear
 
-[Java8 is currently necessary for REBL](#environment-verification).
+* If you're using Java 11, make sure you follow the Java 11 directions.
+* Check that your local ```clj``` is up to date.
+* Confirm the dependencies are correct
 
 ## Stackoverflow!
 
@@ -67,3 +90,7 @@ You're probably using nRepl. In your repl build configuration, make sure you hav
 Your deps.edn is incorrect. Try copying it to the project exactly as above in a new project to test. 
 
 If that works then make sure your project's `org.clojure/clojure` `org.clojure/core.async` and `com.cognitect/rebl` deps are correct and that `:main-opts  ["-m" "cognitect.rebl"]` is in the `:rebl` value map and not in `:extra-deps`.
+
+## clj freezes and a java process hangs
+
+Confirm that your local ```clj``` version is up to date. An early version contained a bug that would cause this behaviour.
