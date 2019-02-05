@@ -56,7 +56,7 @@ Add the following alias to your `deps.edn` file, replacing the path and filename
         {:extra-deps
          {org.clojure/clojure {:mvn/version "1.10.0"}
           org.clojure/core.async {:mvn/version "0.4.490"}
-          com.cognitect/rebl {:local/root "/path/to/REBL/REBL-0.9.109.jar"}
+          com.cognitect/rebl {:local/root "/path/to/REBL/REBL-VERSION.jar"}
           org.openjfx/javafx-fxml     {:mvn/version "11.0.1"}
           org.openjfx/javafx-controls {:mvn/version "11.0.1"}
           org.openjfx/javafx-swing    {:mvn/version "11.0.1"}
