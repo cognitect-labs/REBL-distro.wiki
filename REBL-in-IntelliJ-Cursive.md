@@ -94,3 +94,9 @@ If that works then make sure your project's `org.clojure/clojure` `org.clojure/c
 ## clj freezes and a java process hangs
 
 Confirm that your local ```clj``` version is up to date. An early version contained a bug that would cause this behaviour.
+
+## REBL hides expr when sending form from source
+
+When doing things like "Send form before caret to REPL" from Cursive in a source file, REBL will show an expr that looks like `(clojure.lang.Compiler/load (clojure.lang.LineNumberingPushbackReader. (java.io.StringReader. "(in-ns 'foo)\n\n\n\n\n\n\n(+ 1 1) ...` instead of just `(+ 1 1)`. 
+
+This is some internal Cursive stuff, see: https://github.com/cursive-ide/cursive/issues/2113 and vote for it to be addressed!
