@@ -38,7 +38,7 @@ Add the following alias to your `deps.edn` file, replacing the path and filename
 {:deps {}
  :aliases
        {:rebl {:extra-deps {
-                            org.clojure/clojure    {:mvn/version "1.10.0-RC4"}
+                            org.clojure/clojure    {:mvn/version "1.10.0"}
                             org.clojure/core.async {:mvn/version "0.4.490"}
                             com.cognitect/rebl     {:local/root "/path/to/REBL/REBL-VERSION.jar"}}
                :main-opts  ["-m" "cognitect.rebl"]}}}
