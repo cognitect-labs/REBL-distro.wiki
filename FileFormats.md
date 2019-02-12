@@ -14,4 +14,4 @@ REBL will datafy java.io.Files the contain data to return the contents of those 
 
 ## Browsable Files
 
-REBL will open a [WebView](https://docs.oracle.com/javase/8/javafx/api/javafx/scene/web/WebView.html) on java.io.Files whose name returns a text/ or image/ mimetype from the configured Java FileNameMap(https://docs.oracle.com/javase/7/docs/api/java/net/URLConnection.html#getFileNameMap()).
+REBL will open a [WebView](https://docs.oracle.com/javase/8/javafx/api/javafx/scene/web/WebView.html) on java.io.Files whose name returns a text/ or image/ mimetype from the configured Java [FileNameMap](https://docs.oracle.com/javase/7/docs/api/java/net/URLConnection.html#getFileNameMap()).
