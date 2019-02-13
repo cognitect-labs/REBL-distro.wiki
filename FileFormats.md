@@ -2,7 +2,7 @@
 
 ## Data Files
 
-REBL will datafy java.io.Files the contain data to return the contents of those files, as described below:
+REBL will datafy java.io.Files that contain data to return the contents of those files, as described below:
 
 | Extension     | Format          | Library Required (Tested With)                           |
 | ------------- | -------------   | ------------                                             |
