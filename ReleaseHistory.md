@@ -1,5 +1,12 @@
 * [Download latest](http://rebl.cognitect.com/download.html)
 
+## 0.9.168
+
+* add a path of keys or parenthesized expressions to browser "nav->" to transform the elements in the view 
+* browser "path" shows the path your browsing took
+* tap view has a "browse" button so that you can browse tap results as data
+* column sorts now use Clojure's `compare` where possible
+ 
 ## 0.9.157
 
 * new var nav now shows runtime deps (`:rebl.var/uses` and `:rebl.var/used-by`) and `:rebl/source` if available
