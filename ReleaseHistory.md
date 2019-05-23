@@ -2,7 +2,7 @@
 
 ## 0.9.168
 
-* add a path of keys or parenthesized expressions to browser "nav->" to transform the elements in the view 
+* add a path of keys or parenthesized expressions to browser "nav->" to transform the elements in the viewer 
 * browser "path" shows the path your browsing took
 * tap view has a "browse" button so that you can browse tap results as data
 * column sorts now use Clojure's `compare` where possible
