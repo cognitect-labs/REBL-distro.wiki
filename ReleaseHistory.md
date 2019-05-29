@@ -1,5 +1,10 @@
 * [Download latest](http://rebl.cognitect.com/download.html)
 
+## 0.9.170
+
+* fixed [incompatibility with Java 11](https://github.com/cognitect-labs/REBL-distro/issues/30)
+* `nav->` to `nil` returns `nil` 
+
 ## 0.9.168
 
 * add a path of keys or parenthesized expressions to browser "nav->" to transform the elements in the viewer 
