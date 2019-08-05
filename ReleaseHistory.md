@@ -1,5 +1,15 @@
 * [Download latest](http://rebl.cognitect.com/download.html)
 
+## 0.9.218
+
+This version of REBL replaces the embedded code editor (formerly CodeMirror) with Monaco, the editor engine used in VS Code. While this was a good bit of work under the hood, superficially it might not seem like a lot. This will give us a framework for more features. The first of these is proper paredit support (replacing the parinfer we had before). Please see the [[Hotkeys]]  page for more details.
+
+Monaco has a lot of features already, e.g. code folding (press F1 in the editor to see and search for commands and their keystrokes), and provides hooks for many language editing tasks which we hope to wire up over time.
+
+At present the keybindings are still hardwired, but we plan to offer user-customized bindings.
+
+Speaking of bindings there is a significant change to the default nav bindings - they now conform to the browser standards (Command-L/R, which was always intended but problematic before).
+
 ## 0.9.170
 
 * fixed [incompatibility with Java 11](https://github.com/cognitect-labs/REBL-distro/issues/30)
