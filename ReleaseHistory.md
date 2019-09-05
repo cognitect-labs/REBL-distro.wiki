@@ -1,5 +1,10 @@
 * [Download latest](http://rebl.cognitect.com/download.html)
 
+## 0.9.220
+
+* Improvement: Added copy functionality to the viewer.
+* Improvement: Keep the cursor in view while navigating with selected text.
+
 ## 0.9.218
 
 This version of REBL replaces the embedded code editor (formerly CodeMirror) with Monaco, the editor engine used in VS Code. While this was a good bit of work under the hood, superficially it might not seem like a lot. This will give us a framework for more features. The first of these is proper paredit support (replacing the parinfer we had before). Please see the [[Hotkeys]]  page for more details.
