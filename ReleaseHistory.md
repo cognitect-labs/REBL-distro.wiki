@@ -1,5 +1,10 @@
 * [Download latest](http://rebl.cognitect.com/download.html)
 
+## 0.9.226
+
+* added deps.edn files for supported Java/JavaFX versions to release
+* latest OpenJavaFX 15-ea6 fixes NPEs in [#21](https://github.com/cognitect-labs/REBL-distro/issues/21)
+
 ## 0.9.220
 
 * Improvement: Added copy functionality to the viewer.
