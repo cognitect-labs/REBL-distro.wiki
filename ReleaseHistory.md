@@ -1,4 +1,4 @@
-* [Download latest](http://rebl.cognitect.com/download.html)
+* [Download latest](https://cognitect.com/dev-tools/index.html)
 
 ## 0.9.226
 
