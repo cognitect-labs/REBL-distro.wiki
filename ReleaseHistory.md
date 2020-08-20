@@ -1,5 +1,9 @@
 * [Download latest](https://cognitect.com/dev-tools/index.html)
 
+## 0.9.240
+
+* packaging updated for inclusion in [Cognitect dev-tools](https://cognitect.com/dev-tools/index.html)
+
 ## 0.9.226
 
 * added deps.edn files for supported Java/JavaFX versions to release
