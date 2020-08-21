@@ -1,5 +1,9 @@
 * [Download latest](https://cognitect.com/dev-tools/index.html)
 
+## 0.9.241
+
+* consistently use lower-case in REBL artifact name to avoid problems on case-sensitive file systems
+
 ## 0.9.240
 
 * packaging updated for inclusion in [Cognitect dev-tools](https://cognitect.com/dev-tools/index.html)
