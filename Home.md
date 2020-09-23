@@ -1,1 +1,1 @@
-Welcome to the REBL wiki!
+REBL Documentation is [has moved](https://docs.datomic.com/cloud/other-tools/REBL.html)
